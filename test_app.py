@@ -8,7 +8,7 @@ def test_health():
     assert resposta.status_code == 200
     dados = resposta.get_json()
     assert dados["status"] == "ok"
-    assert dados["device_id"] == "0000"
+    assert dados["device_id"] == "8925"
 
 def test_atualizar_cliente():
     client = app.test_client()
