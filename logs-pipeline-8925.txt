@@ -1,0 +1,11 @@
+2027-01-01T21:31:04.641179+00:00 | INICIO DA INGESTAO - DEVICE_ID=8925
+2027-01-01T21:31:04.641329+00:00 | RECEBIDO: {"event_id": "E001", "device_id": "8925", "temperatura": 25.5}
+2027-01-01T21:31:04.641360+00:00 | EVENTO PROCESSADO: E001
+2027-01-01T21:31:04.641390+00:00 | RECEBIDO: {"event_id": "E001", "device_id": "8925", "temperatura": 25.5}
+2027-01-01T21:31:04.641414+00:00 | DUPLICADO DESCARTADO: E001
+2027-01-01T21:31:04.641440+00:00 | RECEBIDO: {"event_id": "E002", "device_id": "8925", "temperatura": "invalida"}
+2027-01-01T21:31:04.641457+00:00 | EVENTO INVALIDO ENVIADO PARA DLQ: E002
+2027-01-01T21:31:04.641487+00:00 | RECEBIDO: {"event_id": "E003", "device_id": "8925", "temperatura": 27.0}
+2027-01-01T21:31:04.641505+00:00 | EVENTO PROCESSADO: E003
+2027-01-01T21:31:04.641903+00:00 | RESUMO FINAL: {"device_id": "8925", "eventos_recebidos": 4, "eventos_processados": 2, "duplicados_descartados": 1, "eventos_na_dlq": 1, "event_ids_processados": ["E001", "E003"], "status": "concluido", "data_processamento": "2027-01-01T21:31:04.641626+00:00"}
+2027-01-01T21:31:04.641929+00:00 | FIM DO PROCESSAMENTO

@@ -1,0 +1,13 @@
+{
+    "device_id": "8925",
+    "eventos_recebidos": 4,
+    "eventos_processados": 2,
+    "duplicados_descartados": 1,
+    "eventos_na_dlq": 1,
+    "event_ids_processados": [
+        "E001",
+        "E003"
+    ],
+    "status": "concluido",
+    "data_processamento": "2027-01-01T21:31:04.641626+00:00"
+}
